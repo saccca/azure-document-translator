@@ -17,7 +17,7 @@ A lefordított szövegek felhőben történő tárolásához létrehoztam egy Az
 
 A helyileg redundáns tárolás (LRS) az adatokat több példányban tárolja ugyanazon adatközponton belül.
 
-![Storage Account áttekintése](../screenshots/storage-overview.png)
+![Storage Account áttekintése](../azure-screenshots/storage-overview.png)
 
 ## 2. Blob Storage konténer
 
@@ -30,7 +30,7 @@ A lefordított szövegek tárolásához létrehoztam egy output-documents nevű 
 
 A konténer privát, így a benne tárolt fájlok névtelenül nem érhetők el.
 
-![Blob Storage konténerek](../screenshots/storage-containers.png)
+![Blob Storage konténerek](../azure-screenshots/storage-containers.png)
 
 ## 3. Biztonsági és hálózati beállítások
 
@@ -49,4 +49,4 @@ A C# konzolalkalmazás az Azure.Storage.Blobs csomag segítségével tölti fel 
 
 A fordítások TXT-formátumban kerülnek tárolásra. A fájlnevek tartalmazzák a célnyelvet és a fordítás dátumát.
 
-![Felhőben tárolt fordítások](../screenshots/output-documents.png)
+![Felhőben tárolt fordítások](../azure-screenshots/output-documents.png)
