@@ -15,7 +15,7 @@ A szövegek fordításához létrehoztam egy Azure AI Translator szolgáltatást
 
 A szolgáltatás ingyenes tarifacsomagját használtam, amely a projekt megvalósításához elegendő volt.
 
-![Azure AI Translator áttekintése](../screenshots/translator-overview.png)
+![Azure AI Translator áttekintése](../azure-screenshots/translator-overview.png)
 
 ## 2. REST API konfigurálása
 
