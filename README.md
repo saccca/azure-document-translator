@@ -73,8 +73,25 @@ Például:
 - Minimum TLS 1.2
 - API-kulcs alapú hitelesítés
 
+## Környezetei változók
+
+Az alkalmazás a következő környezeti változókat használja:
+
+| Környezeti változó | Leírás |
+|---|---|
+| AZURE_TRANSLATOR_KEY | Azure Translator API-kulcs |
+| AZURE_STORAGE_CONNECTION_STRING | Storage Account kapcsolati karakterlánca |
+
 ## Hibakezelés
 
 Az alkalmazás ellenőrzi a fordítási szolgáltatástól érkező HTTP-válasz állapotkódját.
 
 Hiba esetén az alkalmazás megjeleníti a hibaüzenetet a konzolon.
+
+## Dokumentáció
+
+- [Azure erőforrások létrehozása](docs/azure-setup.md)
+- [Azure Blob Storage konfigurálása](docs/storage-setup.md)
+- [Azure AI Translator konfigurálása](docs/translator-setup.md)
+- [Az alkalmazás tesztelése](docs/testing.md)
+
