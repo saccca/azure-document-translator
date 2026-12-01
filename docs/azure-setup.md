@@ -31,7 +31,7 @@ Az erőforráscsoporton belül két Azure-erőforrást hoztam létre.
 | translatorappblobstorage | Storage Account | Sweden Central |
 | translator-app-service | Azure AI Translator | Sweden Central |
 
-![Azure-erőforráscsoport](../screenshots/resource-group.png)
+![Azure-erőforráscsoport](../azure-screenshots/resource-group.png)
 
 ## 3. Az erőforrások szerepe
 
