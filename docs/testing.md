@@ -28,7 +28,7 @@ Az Azure Blob Storage output-documents konténerében három különböző nyelv
 
 A feltöltött fájlok az Azure Portal felületén, az output-documents konténerben ellenőrizhetők.
 
-![Feltöltött fordítások](../screenshots/output-documents.png)
+![Feltöltött fordítások](../azure-screenshots/output-documents.png)
 
 ## 5. Összegzés
 
